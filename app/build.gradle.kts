@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.myapplication"
+    namespace = "com.example.wallpipi"
     compileSdk {
         version = release(37)
     }

@@ -1,4 +1,4 @@
-package com.example.myapplication.ui.theme
+package com.example.wallpipi.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

@@ -1,4 +1,4 @@
-package com.example.myapplication
+package com.example.wallpipi
 
 import android.app.WallpaperManager
 import android.content.Context
